@@ -2,7 +2,7 @@
 
 API REST desenvolvida em **Java com Spring Boot** para estudar desenvolvimento back-end e consumir dados do universo de _Marvel Rivals_. A aplicação disponibiliza endpoints para consultar heróis, mapas, skins e informações de proficiência, encaminhando as requisições para uma API externa.
 
-> **Status:** projeto de estudo em desenvolvimento.
+> **Status:** A API externa não funciona mais devido ao pedido da desenvolvedora do jogo para retirá-la. Por isso esse projeto não funciona mais, mas toda a lógica pensada por mim ainda pode ser vista.
 
 ## Sumário
 
